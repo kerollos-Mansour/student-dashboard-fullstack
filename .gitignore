@@ -93,3 +93,8 @@ public/
 # Temporary folders
 tmp/
 temp/
+
+# Vercel
+.vercel
+*.vercel.json.backup
+
